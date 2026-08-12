@@ -2,7 +2,7 @@
 
 ---
 
-hands on SIEM project where I deployed **Wazuh** on Ubuntu VM, connected it to a Windows endpoint VM, and monitored security events through a centralized dashboard.
+hands on SIEM project where i deployed **Wazuh** on Ubuntu VM, connected it to a Windows endpoint VM, and monitored security events through a centralized dashboard.
 
 ## 🎥 Video Walkthrough
 > 🔗 [Click here to watch via youtube](https://youtu.be/rQx1VVbLruw)
@@ -12,18 +12,6 @@ hands on SIEM project where I deployed **Wazuh** on Ubuntu VM, connected it to a
 ## 🏗️ Architecture
 
 ![Architecture](https://github.com/user-attachments/assets/c935778d-bc20-4bff-bbe8-cdde12451ead)
-
----
-
-## 📌 What You'll See
-
-- 🛡️ What a SIEM is
-- 💡 Why Wazuh was chosen
-- ⚙️ Wazuh installation
-- 🖥️ Windows agent deployment
-- 🔗 Endpoint registration
-- 🔐 Authentication event monitoring
-- 🔍 Investigating events using Threat Hunting
 
 ---
 
