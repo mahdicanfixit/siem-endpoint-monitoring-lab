@@ -9,7 +9,7 @@ hands on SIEM project where i deployed **Wazuh** on Ubuntu VM, connected it to a
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Diagram
 
 ![Architecture](https://github.com/user-attachments/assets/c935778d-bc20-4bff-bbe8-cdde12451ead)
 
